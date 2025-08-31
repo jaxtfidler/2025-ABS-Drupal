@@ -1,0 +1,27 @@
+uuid: a1014fb6-d807-4bb9-9877-c0fd2e31bbb0
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.main
+  module:
+    - system
+  theme:
+    - personal_theme
+_core:
+  default_config_hash: AYHb6snsFuegDOCwWIphTyLc8FbKYybepFAiDDjr9IU
+id: personal_theme_main_menu
+theme: personal_theme
+region: navbar_left
+weight: -5
+provider: null
+plugin: 'system_menu_block:main'
+settings:
+  id: 'system_menu_block:main'
+  label: 'Main navigation'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 2
+  expand_all_items: false
+visibility: {  }

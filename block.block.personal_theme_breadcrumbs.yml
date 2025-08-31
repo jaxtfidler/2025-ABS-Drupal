@@ -1,0 +1,22 @@
+uuid: b1fcfbcd-a65c-4280-9f31-9ba589de3748
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - personal_theme
+_core:
+  default_config_hash: MU6yD0lzbPI1CPZduskqH_DcOqCfYXL389Gmlus3S1U
+id: personal_theme_breadcrumbs
+theme: personal_theme
+region: header
+weight: -5
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  label_display: '0'
+  provider: system
+visibility: {  }

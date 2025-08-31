@@ -1,0 +1,20 @@
+uuid: 604be844-b778-46b4-b139-2ab52ea8350e
+langcode: en
+status: true
+dependencies:
+  theme:
+    - personal_theme
+_core:
+  default_config_hash: NhIx5kwEJaDQfX1cAjX0PL5Qk-Hnq50YP_CBr14-UyM
+id: personal_theme_local_actions
+theme: personal_theme
+region: header
+weight: -4
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

@@ -1,0 +1,22 @@
+uuid: fab34284-3cee-47ee-ba94-07d0a18fbbcb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_services_provided
+    - paragraphs.paragraphs_type.organization
+  module:
+    - text
+id: paragraph.organization.field_services_provided
+field_name: field_services_provided
+entity_type: paragraph
+bundle: organization
+label: 'Services Provided'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text

@@ -1,0 +1,22 @@
+uuid: 0cea2a8b-d500-4c10-8dac-e8800ef4bc89
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - personal_theme
+_core:
+  default_config_hash: ehI-Zg8C9kypH7Z_qXFZVoD2oGzzqKMi8SROtBDp3oM
+id: personal_theme_messages
+theme: personal_theme
+region: header
+weight: -3
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {  }

@@ -1,0 +1,20 @@
+uuid: 3898c57d-2893-44e8-a528-ae4c45a6e59b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.user.field_art_form
+  module:
+    - user
+id: user.user.field_art_form
+field_name: field_art_form
+entity_type: user
+bundle: user
+label: 'Art Form'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,9 @@
+uuid: 8298ea99-267f-48b3-b050-c407e1577817
+langcode: en
+status: true
+dependencies: {  }
+name: 'Art Types'
+vid: art_types
+description: null
+weight: 0
+new_revision: false

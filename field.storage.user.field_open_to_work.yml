@@ -1,0 +1,27 @@
+uuid: cccb8765-002a-4f21-b23b-b2b3fe9d706e
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+    - user
+id: user.field_open_to_work
+field_name: field_open_to_work
+entity_type: user
+type: list_integer
+settings:
+  allowed_values:
+    -
+      value: 1
+      label: 'Yes'
+    -
+      value: 2
+      label: 'No'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

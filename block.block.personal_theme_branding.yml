@@ -1,0 +1,25 @@
+uuid: 5c080494-776e-44d2-b6b3-872d1bc6529d
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - personal_theme
+_core:
+  default_config_hash: flT_mFzTwQ_H_qGgc54uT_7ps63y1Th0swaBWwH1Hvk
+id: personal_theme_branding
+theme: personal_theme
+region: navbar_branding
+weight: -1
+provider: null
+plugin: system_branding_block
+settings:
+  id: system_branding_block
+  label: 'Site branding'
+  label_display: '0'
+  provider: system
+  use_site_logo: true
+  use_site_name: false
+  use_site_slogan: false
+visibility: {  }

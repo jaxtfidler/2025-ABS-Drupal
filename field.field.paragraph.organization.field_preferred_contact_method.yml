@@ -1,0 +1,21 @@
+uuid: 4c52da39-1251-485a-a1b6-baf4d8f1eae4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_preferred_contact_method
+    - paragraphs.paragraphs_type.organization
+  module:
+    - options
+id: paragraph.organization.field_preferred_contact_method
+field_name: field_preferred_contact_method
+entity_type: paragraph
+bundle: organization
+label: 'Preferred Contact Method'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

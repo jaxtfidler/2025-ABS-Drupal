@@ -1,0 +1,23 @@
+uuid: cd63a662-541b-4030-8ca6-6fb62c7c0963
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_social_media
+    - paragraphs.paragraphs_type.organization
+  module:
+    - link
+id: paragraph.organization.field_social_media
+field_name: field_social_media
+entity_type: paragraph
+bundle: organization
+label: 'Social Media'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link

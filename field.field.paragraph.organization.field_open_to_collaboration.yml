@@ -1,0 +1,21 @@
+uuid: f02e932b-bf3f-44a6-9b8d-ed578255c08d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_open_to_collaboration
+    - paragraphs.paragraphs_type.organization
+  module:
+    - options
+id: paragraph.organization.field_open_to_collaboration
+field_name: field_open_to_collaboration
+entity_type: paragraph
+bundle: organization
+label: 'Open to Collaboration'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

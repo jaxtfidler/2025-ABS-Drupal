@@ -1,0 +1,36 @@
+uuid: fd453360-66e1-40c7-a834-d6a0e05dccb7
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+id: paragraph.field_preferred_contact_method
+field_name: field_preferred_contact_method
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: email
+      label: Email
+    -
+      value: phone_call
+      label: 'Phone Call'
+    -
+      value: sms
+      label: SMS
+    -
+      value: social_media_dms
+      label: 'Social Media DMs'
+    -
+      value: website_form
+      label: 'Website Form'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

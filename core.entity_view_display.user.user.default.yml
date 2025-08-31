@@ -1,0 +1,333 @@
+uuid: edaab340-c40a-4f8a-94f2-739c4876483e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.user.user.field_art_form
+    - field.field.user.user.field_artist_description
+    - field.field.user.user.field_business_email
+    - field.field.user.user.field_first_name
+    - field.field.user.user.field_last_name
+    - field.field.user.user.field_location
+    - field.field.user.user.field_open_to_work
+    - field.field.user.user.field_organization
+    - field.field.user.user.field_profile_image
+    - field.field.user.user.field_pronouns
+    - field.field.user.user.field_social_media
+  module:
+    - address
+    - entity_reference_revisions
+    - image
+    - layout_builder
+    - layout_discovery
+    - link
+    - options
+    - text
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: true
+    allow_custom: false
+    sections:
+      -
+        layout_id: layout_onecol
+        layout_settings:
+          label: ''
+        components:
+          7b417df2-f819-480f-a7f9-50bebb30eaec:
+            uuid: 7b417df2-f819-480f-a7f9-50bebb30eaec
+            region: content
+            configuration:
+              id: 'extra_field_block:user:user:member_for'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+            weight: 1
+            additional: {  }
+          8759b1c8-6c22-4c1b-a250-c8c2e4d3bf8c:
+            uuid: 8759b1c8-6c22-4c1b-a250-c8c2e4d3bf8c
+            region: content
+            configuration:
+              id: 'field_block:user:user:field_first_name'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: string
+                label: above
+                settings:
+                  link_to_entity: false
+                third_party_settings: {  }
+            weight: 2
+            additional: {  }
+          502da335-3a51-4887-b0f3-2f9e9c09e25a:
+            uuid: 502da335-3a51-4887-b0f3-2f9e9c09e25a
+            region: content
+            configuration:
+              id: 'field_block:user:user:field_last_name'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: string
+                label: above
+                settings:
+                  link_to_entity: false
+                third_party_settings: {  }
+            weight: 3
+            additional: {  }
+          9641e977-d9ed-4b6f-a633-5c3872bc6691:
+            uuid: 9641e977-d9ed-4b6f-a633-5c3872bc6691
+            region: content
+            configuration:
+              id: 'field_block:user:user:field_business_email'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: basic_string
+                label: above
+                settings: {  }
+                third_party_settings: {  }
+            weight: 4
+            additional: {  }
+          0d03ac12-aca9-43f2-841e-0d01fd9609f9:
+            uuid: 0d03ac12-aca9-43f2-841e-0d01fd9609f9
+            region: content
+            configuration:
+              id: 'field_block:user:user:field_artist_description'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: text_default
+                label: above
+                settings: {  }
+                third_party_settings: {  }
+            weight: 5
+            additional: {  }
+          40adc078-303a-43f7-92ef-02958ae90841:
+            uuid: 40adc078-303a-43f7-92ef-02958ae90841
+            region: content
+            configuration:
+              id: 'field_block:user:user:field_pronouns'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: list_default
+                label: above
+                settings: {  }
+                third_party_settings: {  }
+            weight: 7
+            additional: {  }
+          e2283383-7f6c-4ce8-ba5e-08db9ff3e545:
+            uuid: e2283383-7f6c-4ce8-ba5e-08db9ff3e545
+            region: content
+            configuration:
+              id: 'field_block:user:user:field_art_form'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: string
+                label: above
+                settings:
+                  link_to_entity: false
+                third_party_settings: {  }
+            weight: 8
+            additional: {  }
+          31e12021-825d-41c0-ba98-08ff2bae14cc:
+            uuid: 31e12021-825d-41c0-ba98-08ff2bae14cc
+            region: content
+            configuration:
+              id: 'field_block:user:user:field_open_to_work'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: list_default
+                label: above
+                settings: {  }
+                third_party_settings: {  }
+            weight: 9
+            additional: {  }
+          91e931f0-b946-4c78-8093-d045909b6a2f:
+            uuid: 91e931f0-b946-4c78-8093-d045909b6a2f
+            region: content
+            configuration:
+              id: 'field_block:user:user:field_location'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: address_default
+                label: above
+                settings: {  }
+                third_party_settings: {  }
+            weight: 10
+            additional: {  }
+          482b62ac-90fd-4ec6-874f-29b6933071d7:
+            uuid: 482b62ac-90fd-4ec6-874f-29b6933071d7
+            region: content
+            configuration:
+              id: 'field_block:user:user:field_profile_image'
+              label: 'Profile Image'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: image
+                label: above
+                settings:
+                  image_link: ''
+                  image_style: medium
+                  image_loading:
+                    attribute: lazy
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+          5f5a2d58-7ce4-4213-a20c-7415143cd04f:
+            uuid: 5f5a2d58-7ce4-4213-a20c-7415143cd04f
+            region: content
+            configuration:
+              id: 'field_block:user:user:field_organization'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: entity_reference_revisions_entity_view
+                label: above
+                settings:
+                  view_mode: default
+                  link: ''
+                third_party_settings: {  }
+            weight: 11
+            additional: {  }
+          c46598d2-54eb-4cc0-94e9-c96452068d1b:
+            uuid: c46598d2-54eb-4cc0-94e9-c96452068d1b
+            region: content
+            configuration:
+              id: 'field_block:user:user:field_social_media'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: link
+                label: above
+                settings:
+                  trim_length: 80
+                  url_only: false
+                  url_plain: false
+                  rel: ''
+                  target: ''
+                third_party_settings: {  }
+            weight: 12
+            additional: {  }
+        third_party_settings: {  }
+_core:
+  default_config_hash: mZLyuWM9CQx2ZJVqFGSbzgFnHzudVbHBYmdU256A5Wk
+id: user.user.default
+targetEntityType: user
+bundle: user
+mode: default
+content:
+  field_art_form:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 13
+    region: content
+  field_artist_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  field_business_email:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  field_first_name:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_last_name:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_location:
+    type: address_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 15
+    region: content
+  field_open_to_work:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 14
+    region: content
+  field_organization:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 16
+    region: content
+  field_profile_image:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  field_pronouns:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 11
+    region: content
+  field_social_media:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 17
+    region: content
+  member_for:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: content
+hidden: {  }

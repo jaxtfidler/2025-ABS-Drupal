@@ -1,0 +1,21 @@
+uuid: 88098dfd-e095-4d44-8f62-5c71f4bbdfe6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.user.field_pronouns
+  module:
+    - options
+    - user
+id: user.user.field_pronouns
+field_name: field_pronouns
+entity_type: user
+bundle: user
+label: Pronouns
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

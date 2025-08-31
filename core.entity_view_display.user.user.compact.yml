@@ -1,0 +1,39 @@
+uuid: 9304b518-e2df-4d7d-81cf-d44c310ca638
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.user.compact
+    - field.field.user.user.field_art_form
+    - field.field.user.user.field_artist_description
+    - field.field.user.user.field_business_email
+    - field.field.user.user.field_first_name
+    - field.field.user.user.field_last_name
+    - field.field.user.user.field_location
+    - field.field.user.user.field_open_to_work
+    - field.field.user.user.field_organization
+    - field.field.user.user.field_profile_image
+    - field.field.user.user.field_pronouns
+    - field.field.user.user.field_social_media
+  module:
+    - user
+_core:
+  default_config_hash: 00zr_RBdTjPjBGITD3h4c1ESQZimjdVCcHGt1trLqIY
+id: user.user.compact
+targetEntityType: user
+bundle: user
+mode: compact
+content: {  }
+hidden:
+  field_art_form: true
+  field_artist_description: true
+  field_business_email: true
+  field_first_name: true
+  field_last_name: true
+  field_location: true
+  field_open_to_work: true
+  field_organization: true
+  field_profile_image: true
+  field_pronouns: true
+  field_social_media: true
+  member_for: true

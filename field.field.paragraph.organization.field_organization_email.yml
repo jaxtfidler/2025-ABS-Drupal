@@ -1,0 +1,19 @@
+uuid: a5b77799-d48b-4437-be6a-33d9f4c9df24
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_organization_email
+    - paragraphs.paragraphs_type.organization
+id: paragraph.organization.field_organization_email
+field_name: field_organization_email
+entity_type: paragraph
+bundle: organization
+label: 'Organization Email'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: email

@@ -1,0 +1,18 @@
+uuid: 0df318e8-ba75-484a-a6f8-1db5f03d40d2
+langcode: en
+status: true
+dependencies:
+  module:
+    - user
+id: user.field_business_email
+field_name: field_business_email
+entity_type: user
+type: email
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

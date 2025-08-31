@@ -1,0 +1,30 @@
+uuid: d277fe75-71be-408f-9663-a7dc0ddc98dc
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+id: paragraph.field_audience
+field_name: field_audience
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: blind
+      label: Blind
+    -
+      value: deaf
+      label: Deaf
+    -
+      value: neurodivergent
+      label: Neurodivergent
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

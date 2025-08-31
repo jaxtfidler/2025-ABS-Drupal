@@ -1,0 +1,15 @@
+uuid: 91ab568a-8ff6-4196-8f48-b662c81c2d64
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.artist_profile
+  module:
+    - node
+id: artist
+label: Artist
+weight: 4
+is_admin: false
+permissions:
+  - 'create artist_profile content'
+  - 'edit own artist_profile content'

@@ -1,0 +1,22 @@
+uuid: 4e20412d-7bac-421d-9611-039f350ae851
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - personal_theme
+_core:
+  default_config_hash: flvv0bdT9Vx76yYXU-vczL7rnrk2xJ1thabDC9bAXKg
+id: personal_theme_content
+theme: personal_theme
+region: content
+weight: -5
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

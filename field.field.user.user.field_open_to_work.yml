@@ -1,0 +1,21 @@
+uuid: 0e22eeb8-517f-4f28-9770-85acb9ba0924
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.user.field_open_to_work
+  module:
+    - options
+    - user
+id: user.user.field_open_to_work
+field_name: field_open_to_work
+entity_type: user
+bundle: user
+label: 'Open to Work'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_integer

@@ -1,0 +1,31 @@
+uuid: 284db709-04c5-4eb7-81fc-4ab7685749c8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.user.field_organization
+    - paragraphs.paragraphs_type.organization
+  module:
+    - entity_reference_revisions
+    - user
+id: user.user.field_organization
+field_name: field_organization
+entity_type: user
+bundle: user
+label: Organization
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      organization: organization
+    negate: 0
+    target_bundles_drag_drop:
+      organization:
+        weight: 2
+        enabled: true
+field_type: entity_reference_revisions

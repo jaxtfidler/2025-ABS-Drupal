@@ -1,0 +1,19 @@
+uuid: b1f169b3-590b-47c0-ab23-d63629806a0f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_type
+    - paragraphs.paragraphs_type.organization
+id: paragraph.organization.field_type
+field_name: field_type
+entity_type: paragraph
+bundle: organization
+label: Type
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

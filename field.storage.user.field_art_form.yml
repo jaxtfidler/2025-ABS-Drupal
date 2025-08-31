@@ -1,0 +1,21 @@
+uuid: 3087f10b-7292-4b56-b744-97b6008ef85b
+langcode: en
+status: true
+dependencies:
+  module:
+    - user
+id: user.field_art_form
+field_name: field_art_form
+entity_type: user
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

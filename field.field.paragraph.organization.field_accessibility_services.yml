@@ -1,0 +1,21 @@
+uuid: 947af5d8-89e5-40d9-b31e-7ae393f495d0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_accessibility_services
+    - paragraphs.paragraphs_type.organization
+  module:
+    - options
+id: paragraph.organization.field_accessibility_services
+field_name: field_accessibility_services
+entity_type: paragraph
+bundle: organization
+label: 'Accessibility Services'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

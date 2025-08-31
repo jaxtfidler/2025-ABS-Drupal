@@ -1,0 +1,21 @@
+uuid: ded786a1-af84-4505-aa92-7bb224618baa
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_phone_number
+    - paragraphs.paragraphs_type.organization
+  module:
+    - telephone
+id: paragraph.organization.field_phone_number
+field_name: field_phone_number
+entity_type: paragraph
+bundle: organization
+label: 'Phone Number'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: telephone

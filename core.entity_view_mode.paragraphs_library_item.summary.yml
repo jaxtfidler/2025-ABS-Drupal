@@ -1,0 +1,13 @@
+uuid: 3bdb797a-2cc1-46b1-9292-ca9f7a73431a
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs_library
+_core:
+  default_config_hash: _YqHTUZ5t7SWq5sE0bJwbSNH9CaL_KIbwu-rURJ6sXo
+id: paragraphs_library_item.summary
+label: Summary
+description: null
+targetEntityType: paragraphs_library_item
+cache: true

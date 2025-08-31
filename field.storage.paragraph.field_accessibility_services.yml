@@ -1,0 +1,30 @@
+uuid: 135a9719-702d-4aa7-a242-805e61f23fce
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+id: paragraph.field_accessibility_services
+field_name: field_accessibility_services
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: braille
+      label: Braille
+    -
+      value: interpreters
+      label: Interpreters
+    -
+      value: audio_description
+      label: 'Audio Description'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

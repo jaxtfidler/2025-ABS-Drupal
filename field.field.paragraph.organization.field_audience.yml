@@ -1,0 +1,21 @@
+uuid: 299586f8-5b2e-40cb-ab90-92af6c49a015
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_audience
+    - paragraphs.paragraphs_type.organization
+  module:
+    - options
+id: paragraph.organization.field_audience
+field_name: field_audience
+entity_type: paragraph
+bundle: organization
+label: Audience
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

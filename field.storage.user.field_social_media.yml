@@ -1,0 +1,19 @@
+uuid: 3b575693-39e1-4e64-9ed3-744dd42ba9cd
+langcode: en
+status: true
+dependencies:
+  module:
+    - link
+    - user
+id: user.field_social_media
+field_name: field_social_media
+entity_type: user
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 5
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false
